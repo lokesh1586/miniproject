@@ -1,0 +1,20 @@
+{
+  "timeZone": "Asia/Kolkata",
+  "leadDays": 2,
+  "countries": [
+    "India", "Singapore", "United Arab Emirates", "China", "Malaysia",
+    "Sri Lanka", "Netherlands", "Germany", "United Kingdom", "United States"
+  ],
+  "cargoCategories": [
+    { "label": "Clothing and textiles" },
+    { "label": "Vegetables" },
+    { "label": "Fruits (non-perishable or short-transit only, if applicable)" },
+    { "label": "Packaged food (non-perishable)" },
+    { "label": "Spices and dry goods" },
+    { "label": "Handicrafts" },
+    { "label": "Furniture" },
+    { "label": "Machine parts and tools" },
+    { "label": "Stationery and books" },
+    { "label": "Other general cargo (requires Admin review)", "requiresAdminReview": true }
+  ]
+}
